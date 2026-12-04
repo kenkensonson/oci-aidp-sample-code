@@ -1,0 +1,10 @@
+2026-11-28T09:00:00Z INFO order-api request_id=req-001 duration_ms=120 message=Order accepted; order_id=ORD-10001
+2026-11-28T09:00:10Z INFO order-api request_id=req-002 duration_ms=95 message=Inventory reserved; order_id=ORD-10002
+2026-11-28T09:00:20Z WARN order-api request_id=req-003 duration_ms=1800 message=Inventory service response was slow; order_id=ORD-10003
+2026-11-28T09:00:30Z ERROR order-api request_id=req-004 duration_ms=3050 message=Order registration failed: database timeout; order_id=ORD-10004
+2026-11-28T09:00:40Z INFO order-api request_id=req-005 duration_ms=210 message=Payment authorized; order_id=ORD-10005
+2026-11-28T09:00:50Z INFO order-api request_id=req-006 duration_ms=80 message=Shipment request queued; order_id=ORD-10006
+2026-11-28T09:01:00Z WARN order-api request_id=req-007 duration_ms=1600 message=Payment gateway response was slow; order_id=ORD-10007
+2026-11-28T09:01:10Z INFO order-api request_id=req-008 duration_ms=140 message=Order status retrieved; order_id=ORD-10008
+2026-11-28T09:01:20Z ERROR order-api request_id=req-009 duration_ms=450 message=Payment authorization failed: card declined; order_id=ORD-10009
+2026-11-28T09:01:30Z INFO order-api request_id=req-010 duration_ms=110 message=Order confirmation email queued; order_id=ORD-10010
